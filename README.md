@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Roblox+%26+Luau+Developer;Full-stack-ish+Dev;C%23+%7C+Java+%7C+JS+%7C+C%2B%2B;Websites%2C+Minecraft+Servers+%26+Pterodactyl;Always+got+something+in+the+works" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Developer;Lua+%7C+Luau+%7C+Java+%7C+JS;HTML%2FCSS+%7C+C%23+%7C+C%2B%2B;Bots+%7C+Sites+%7C+Minecraft+Servers;Always+building+something+interesting" alt="Typing SVG"/>
 </a>
 
 </div>
@@ -18,7 +18,7 @@
 
 ### 🌙 about me
 
-I'm a developer who messes with a bit of everything — **Lua / Luau**, **Java**, **JavaScript**, **HTML / CSS**, **C#** and **C++**. From Roblox scripting and UI work to websites, Minecraft servers and **Pterodactyl** panels. Full-stack-ish, the honest kind — always got something else in the works too.
+I'm a developer who messes with a bit of everything — **Lua / Luau**, **Java**, **JavaScript**, **HTML / CSS**, **C#** and **C++**. Roblox scripting, Minecraft mods, Discord bots, websites, **Pterodactyl** panels and full Minecraft servers. Full-stack-ish, the honest kind — always got something else in the works too.
 
 </td>
 <td valign="top" width="50%">
@@ -50,7 +50,31 @@ I'm a developer who messes with a bit of everything — **Lua / Luau**, **Java**
 
 <div align="center">
 
-### 🚀 featured
+### 🔒 private projects
+
+<sub>my private repos on GitHub — names and one-liners only, the good stuff stays behind the lock.</sub>
+
+</div>
+
+| project | what it does |
+|:--|:--|
+| **Methanol Client** | Minecraft Fabric client mod — its own UI, overlay/HUD manager, custom themes and remote command system. |
+| **Volt Project** | NoAuth build of the Volt executor — real-build layer plus a community auto-updater. |
+| **FIAT Bot** | Discord sales bot for FightInATown cash — private tickets, sales panel, stock control and referrals. |
+| **Nitrogen** | Roblox animation hub — 13 tabs, live 3D avatar previews, emote wheel and configs. |
+| **FightInATown Hub** | FightInATown script hub — combat, farm, ESP, aim assist and live character previews. |
+| **Volt UI** | Volt frontend rebuilt in Tauri 2 with executor integration. |
+| **Matcha Launcher** | Keyless launcher for the Matcha v2 client — usermode package and local auth responder. |
+| **KuteHax UI** | ImGui DX11 overlay, Roblox Lua UI library and a live media bridge. |
+| **VoidBot** | Python Discord bot with a custom CLI boot panel. |
+| **OpenPhoenix** | Paper/Spigot staff plugin with MySQL/MongoDB support. |
+| **Real UI** | SvelteKit + Tauri frontend bundle for the Real 3.1.0 app. |
+
+<br/>
+
+<div align="center">
+
+### 📦 public repo
 
 <a href="https://github.com/VoidSupressed/Resonance-Library">
   <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=VoidSupressed&repo=Resonance-Library&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&border_color=8B5CF6" height="150"/>
