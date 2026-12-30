@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0D1117&height=220&section=header&text=VoidSupress&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Luau%20Developer%20%26%20UI%20Library%20Author&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="VoidSupress banner"/>
 
 <br/>
 
@@ -90,6 +90,6 @@ I write **Luau** for **Roblox** and build UI libraries — like **[Resonance](ht
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8B5CF6&height=100&section=footer"/>
+<img src="assets/footer.svg" width="100%" alt="wave footer"/>
 
 </div>

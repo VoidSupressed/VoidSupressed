@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="wave footer">
+  <defs>
+    <linearGradient id="f1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="f2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 34 C 170 90 340 12 520 46 C 700 80 880 16 1060 52 C 1150 70 1230 52 1280 40 L1280 120 L0 120 Z" fill="url(#f1)" opacity="0.3"/>
+  <path d="M0 66 C 190 104 380 34 570 68 C 760 102 950 38 1140 74 C 1200 84 1250 78 1280 72 L1280 120 L0 120 Z" fill="url(#f2)" opacity="0.82"/>
+</svg>
