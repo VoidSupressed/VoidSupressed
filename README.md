@@ -31,8 +31,8 @@ I'm a developer who messes with a bit of everything — **Lua / Luau**, **Java**
 <img src="https://img.shields.io/badge/Java-22D3EE?style=for-the-badge&logo=openjdk&logoColor=0D1117"/>
 <img src="https://img.shields.io/badge/JavaScript-67E8F9?style=for-the-badge&logo=javascript&logoColor=0D1117"/>
 <img src="https://img.shields.io/badge/HTML5-8B5CF6?style=for-the-badge&logo=html5&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/CSS3-A78BFA?style=for-the-badge&logo=css3&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/C%23-22D3EE?style=for-the-badge&logo=csharp&logoColor=0D1117"/>
+<img src="https://img.shields.io/badge/CSS3-A78BFA?style=for-the-badge&logo=css&logoColor=0D1117"/>
+<img src="https://img.shields.io/badge/C%23-22D3EE?style=for-the-badge&logo=dotnet&logoColor=0D1117"/>
 <img src="https://img.shields.io/badge/C%2B%2B-67E8F9?style=for-the-badge&logo=cplusplus&logoColor=0D1117"/>
 <img src="https://img.shields.io/badge/Roblox-8B5CF6?style=for-the-badge&logo=roblox&logoColor=0D1117"/>
 <img src="https://img.shields.io/badge/Minecraft-A78BFA?style=for-the-badge&logo=minecraft&logoColor=0D1117"/>
