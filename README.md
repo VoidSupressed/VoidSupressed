@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0D1117&height=220&section=header&text=VoidSupress&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Luau%20Developer%20%26%20UI%20Library%20Author&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0D1117&height=220&section=header&text=VoidSupress&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Luau%20Developer%20%26%20UI%20Library%20Author&descAlignY=58&descSize=18" width="100%"/>
 
 <br/>
 
@@ -46,7 +46,7 @@ I write **Luau** for **Roblox** and build UI libraries — like **[Resonance](ht
 ### 🚀 featured
 
 <a href="https://github.com/VoidSupressed/Resonance-Library">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VoidSupressed&repo=Resonance-Library&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&border_color=8B5CF6" height="150"/>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=VoidSupressed&repo=Resonance-Library&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&border_color=8B5CF6" height="150"/>
 </a>
 
 </div>
@@ -55,14 +55,14 @@ I write **Luau** for **Roblox** and build UI libraries — like **[Resonance](ht
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=VoidSupressed&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&ring_color=8B5CF6" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VoidSupressed&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&border_color=8B5CF6" height="165"/>
+<img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=VoidSupressed&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&ring_color=8B5CF6" height="165"/>
+<img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=VoidSupressed&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&border_color=8B5CF6" height="165"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VoidSupressed&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B8B" height="165"/>
+<img src="https://streak-stats.demolab.com/?user=VoidSupressed&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B8B" height="165"/>
 
 </div>
 
