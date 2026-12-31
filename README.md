@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="VoidSupress banner"/>
-
-<br/>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Developer;Lua+%7C+Luau+%7C+Java+%7C+JS;HTML%2FCSS+%7C+C%23+%7C+C%2B%2B;Bots+%7C+Sites+%7C+Minecraft+Servers;Always+building+something+interesting" alt="Typing SVG"/>
 </a>
