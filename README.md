@@ -1,54 +1,55 @@
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=120&color=F472B6"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F472B6&center=true&vCenter=true&width=640&lines=Developer;Lua+%7C+Luau+%7C+Java+%7C+JS;HTML%2FCSS+%7C+C%23+%7C+C%2B%2B;Bots+%7C+Sites+%7C+Minecraft+Servers;Always+building+something+interesting)](https://git.io/typing-svg)
+
+<p align="center"><sub>Roblox scripting · Minecraft mods · Discord bots · sites · full Minecraft servers</sub></p>
+
+###
+
+<details>
+    <summary><b>💻 My skills</b></summary>
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Developer;Lua+%7C+Luau+%7C+Java+%7C+JS;HTML%2FCSS+%7C+C%23+%7C+C%2B%2B;Bots+%7C+Sites+%7C+Minecraft+Servers;Always+building+something+interesting" alt="Typing SVG"/>
-</a>
+### Languages:
+![Luau](https://img.shields.io/badge/-Luau-F472B6?style=flat&logo=lua&logoColor=white)&nbsp;
+![Lua](https://img.shields.io/badge/-Lua-F472B6?style=flat&logo=lua&logoColor=white)&nbsp;
+![Java](https://img.shields.io/badge/-Java-F472B6?style=flat&logo=openjdk&logoColor=white)&nbsp;
+![JavaScript](https://img.shields.io/badge/-JavaScript-F472B6?style=flat&logo=javascript&logoColor=white)&nbsp;
+![HTML](https://img.shields.io/badge/-HTML-F472B6?style=flat&logo=html5&logoColor=white)&nbsp;
+![CSS](https://img.shields.io/badge/-CSS-F472B6?style=flat&logo=css3&logoColor=white)&nbsp;
+![C#](https://img.shields.io/badge/-C%23-F472B6?style=flat&logo=dotnet&logoColor=white)&nbsp;
+![C++](https://img.shields.io/badge/-C%2B%2B-F472B6?style=flat&logo=cplusplus&logoColor=white)&nbsp;
+
+### Tools:
+![Roblox](https://img.shields.io/badge/-Roblox-F472B6?style=flat&logo=roblox&logoColor=white)&nbsp;
+![Minecraft](https://img.shields.io/badge/-Minecraft-F472B6?style=flat&logo=minecraft&logoColor=white)&nbsp;
+![Pterodactyl](https://img.shields.io/badge/-Pterodactyl-F472B6?style=flat&logo=pterodactyl&logoColor=white)&nbsp;
+![Git](https://img.shields.io/badge/-Git-F472B6?style=flat&logo=git&logoColor=white)&nbsp;
+![VS Code](https://img.shields.io/badge/-VS%20Code-F472B6?style=flat&logo=visualstudiocode&logoColor=white)&nbsp;
+
+### OS:
+![Windows](https://img.shields.io/badge/-Windows-F472B6?style=flat&logo=windows&logoColor=white)&nbsp;
+![Linux](https://img.shields.io/badge/-Linux-F472B6?style=flat&logo=linux&logoColor=white)&nbsp;
 
 </div>
+</details>
 
-<br/>
+<details>
+  <summary><b>📊 Stats</b></summary>
+  <div align="center">
+    <img width="52%" height="195px" src="https://github-readme-stats.vercel.app/api?username=VoidSupressed&show_icons=true&count_private=true&hide_border=true&title_color=F472B6&icon_color=F472B6&text_color=c9d1d9&bg_color=0d1117" alt="VoidSupress GitHub Stats"/>
+    <img width="44%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VoidSupressed&layout=compact&hide_border=true&title_color=F472B6&text_color=F472B6&bg_color=0d1117"/>
+  </div>
 
-<table align="center">
-<tr>
-<td valign="top" width="50%">
+![github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=VoidSupressed&bg_color=0d1117&color=F472B6&line=F472B6&point=FBCFE8&area=true&hide_border=true)
 
-### 🌙 about me
+</details>
 
-I'm a developer who messes with a bit of everything — **Lua / Luau**, **Java**, **JavaScript**, **HTML / CSS**, **C#** and **C++**. Roblox scripting, Minecraft mods, Discord bots, websites, **Pterodactyl** panels and full Minecraft servers. Full-stack-ish, the honest kind — always got something else in the works too.
-
-</td>
-<td valign="top" width="50%">
-
-### ⚡ stack
-
-<p>
-<img src="https://img.shields.io/badge/Luau-8B5CF6?style=for-the-badge&logo=lua&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/Lua-A78BFA?style=for-the-badge&logo=lua&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/Java-22D3EE?style=for-the-badge&logo=openjdk&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/JavaScript-67E8F9?style=for-the-badge&logo=javascript&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/HTML5-8B5CF6?style=for-the-badge&logo=html5&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/CSS3-A78BFA?style=for-the-badge&logo=css&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/C%23-22D3EE?style=for-the-badge&logo=dotnet&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/C%2B%2B-67E8F9?style=for-the-badge&logo=cplusplus&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/Roblox-8B5CF6?style=for-the-badge&logo=roblox&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/Minecraft-A78BFA?style=for-the-badge&logo=minecraft&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/Pterodactyl-22D3EE?style=for-the-badge&logo=pterodactyl&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/Linux-67E8F9?style=for-the-badge&logo=linux&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=0D1117"/>
-<img src="https://img.shields.io/badge/VS%20Code-A78BFA?style=for-the-badge&logo=visualstudiocode&logoColor=0D1117"/>
-</p>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
+<details>
+    <summary><b>🔒 Projects</b></summary>
 <div align="center">
 
-### 🔒 private projects
-
-<sub>my private repos on GitHub — names and one-liners only, the good stuff stays behind the lock.</sub>
+<sub>private repos — names and one-liners only, the good stuff stays behind the lock.</sub>
 
 </div>
 
@@ -66,57 +67,32 @@ I'm a developer who messes with a bit of everything — **Lua / Luau**, **Java**
 | **OpenPhoenix** | Paper/Spigot staff plugin with MySQL/MongoDB support. |
 | **Real UI** | SvelteKit + Tauri frontend bundle for the Real 3.1.0 app. |
 
-<br/>
-
 <div align="center">
 
-### 📦 public repo
+<sub>public repo</sub>
 
 <a href="https://github.com/VoidSupressed/Resonance-Library">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/pin/?username=VoidSupressed&repo=Resonance-Library&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&border_color=8B5CF6" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VoidSupressed&repo=Resonance-Library&hide_border=true&bg_color=0D1117&title_color=F472B6&icon_color=F472B6&text_color=FFFFFF&border_color=F472B6" height="150"/>
 </a>
 
 </div>
 
-<br/>
+</details>
 
-<div align="center">
+##
 
-<img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=VoidSupressed&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&ring_color=8B5CF6" height="165"/>
-<img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=VoidSupressed&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&border_color=8B5CF6" height="165"/>
-
+<div align="left">
+  <a href="https://discord.gg/8dFnsMKSGM" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=F472B6&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"/>
+  </a>
+  <a href="https://fakecrime.bio/VoidSupress" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Site&logo=googlechrome&label=&color=F472B6&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="site"/>
+  </a>
+  <a href="https://github.com/VoidSupressed" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=F472B6&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="github logo"/>
+  </a>
 </div>
 
-<div align="center">
+##
 
-<img src="https://streak-stats.demolab.com/?user=VoidSupressed&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B8B" height="165"/>
-
-</div>
-
-<div align="center">
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=VoidSupressed&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=22D3EE&area=true&hide_border=true)
-
-</div>
-
-<div align="center">
-
-### 📫 find me
-
-<a href="https://discord.gg/8dFnsMKSGM">
-  <img src="https://img.shields.io/badge/Discord-8B5CF6?style=for-the-badge&logo=discord&logoColor=0D1117"/>
-</a>
-<a href="https://fakecrime.bio/VoidSupress">
-  <img src="https://img.shields.io/badge/Site-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=0D1117"/>
-</a>
-<a href="https://github.com/VoidSupressed">
-  <img src="https://img.shields.io/badge/GitHub-A78BFA?style=for-the-badge&logo=github&logoColor=0D1117"/>
-</a>
-
-</div>
-
-<div align="center">
-
-<img src="assets/footer.svg" width="100%" alt="wave footer"/>
-
-</div>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=120&color=F472B6&section=footer"/>
