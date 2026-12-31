@@ -1,8 +1,12 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=120&color=F472B6"/>
 
+<div align="center">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F472B6&center=true&vCenter=true&width=640&lines=Developer;Lua+%7C+Luau+%7C+Java+%7C+JS;HTML%2FCSS+%7C+C%23+%7C+C%2B%2B;Bots+%7C+Sites+%7C+Minecraft+Servers;Always+building+something+interesting)](https://git.io/typing-svg)
 
-<p align="center"><sub>Roblox scripting · Minecraft mods · Discord bots · sites · full Minecraft servers</sub></p>
+<sub>Roblox scripting · Minecraft mods · Discord bots · sites · full Minecraft servers</sub>
+
+</div>
 
 ###
 
